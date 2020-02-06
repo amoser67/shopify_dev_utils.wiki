@@ -4,5 +4,6 @@
 * Added special sub-directory `/snippets/inline-scripts`
 * Added post and get products functionality
 * Moving other local data to `shopify_dev_utils/local-data`
+* Deleting local asset files directly now properly deleted them from the Shopify server.
 * Updated `README.md`.
 
