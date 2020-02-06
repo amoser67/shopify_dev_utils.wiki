@@ -1,8 +1,8 @@
 ### Version 1.0.15
 
-* Fixed issues with renaming events.
-* Added special sub-directory "/snippets/inline-scripts"
+* Fixed problem where renaming a file locally would fail to delete the old version on the Shopify server.
+* Added special sub-directory `/snippets/inline-scripts`
 * Added post and get products functionality
-* Moving other local data to the local-data dir
-* Updated README.
+* Moving other local data to `shopify_dev_utils/local-data`
+* Updated `README.md`.
 
