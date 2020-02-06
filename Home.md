@@ -1,6 +1,6 @@
 Version Notes
 
-# Version 1.0.15
+### Version 1.0.15
 
 * Fixed issues with renaming events.
 * Added special sub-directory "/snippets/inline-scripts"
