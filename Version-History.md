@@ -1,5 +1,3 @@
-Version Notes
-
 ### Version 1.0.15
 
 * Fixed issues with renaming events.
