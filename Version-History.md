@@ -7,5 +7,7 @@
 * Deleting local asset files directly now properly deleted them from the Shopify server.
 * Updated `README.md`.
 
+***
+
 ### Version 1.0.16
 * Added a delay to the page refresh triggered by script events.
