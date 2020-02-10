@@ -12,11 +12,17 @@
 ### Version 1.0.16
 * Added a delay to the page refresh triggered by script events.
 
+***
+
 ### Versions 1.0.17, 1.0.18
 * Updated second step of the setup instructions from the README.
 
+***
+
 ### Version 1.0.19
 * Changed command to open browser on windows to "start"
+
+***
 
 ### Version 1.0.20
 * Changed execFile to exec when using "start" command to open a browser.  This was to make it work for Windows users (not the only solution).
