@@ -26,3 +26,20 @@
 
 ### Version 1.0.20
 * Changed execFile to exec when using "start" command to open a browser.  This was to make it work for Windows users (not the only solution).
+
+***
+
+### Version 1.0.21
+* Fixed typo from previous version.
+
+***
+
+### Version 1.0.22
+* Added support for Windows style paths.
+
+***
+
+### Version 1.0.23
+* Updated deploy command so that it is functional again.
+
+***
