@@ -43,3 +43,8 @@
 * Updated deploy command so that it is functional again.
 
 ***
+
+### Version 1.0.31
+* When uploading a file that Shopify rejects due to some error(s), a message describing the problem is now provided, rather than just providing the error code. This makes finding liquid errors a lot easier.
+* Additional functions have been added that allow performing various API operations on Shopify's REST Admin API.
+* When saving a theme file, a better delay has been added before we try to refresh the page, reducing the chance that we refresh the page before the updated file has been received/processed by Shopify.
